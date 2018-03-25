@@ -5,7 +5,7 @@ Until this date:
 * Were decided:
  1. Kristian P. & Klevis Xh. - to made a research and gather some information on the image processing, using opencv
  2. All the group members continued with some more advances concepts of the symfony framework
- 3. Nail S. decided to deal with the structure of the database
+ 3. Nail S. decided to deal with the schema of the database
 ***
 
 
