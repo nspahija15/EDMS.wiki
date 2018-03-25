@@ -15,7 +15,9 @@ Dear Goku
 As a group we decided firstly to finish up the web application of the Epoka Dormitory and then if we had time to build the application. As we decided with the team leader he suggested working on Symfony. I watched some of the tutorials the tema leader gave us about symphony. It took a lot of time to configure and make it work. I started learning some of the tutorials. 
 
 see you 
+
 ------
+
 
 Dear Goku
 25 March 2018
