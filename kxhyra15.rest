@@ -1,5 +1,5 @@
 
->### 11 March 2018
+11 March 2018
 
 Until this day after I had seen a Youtube video about an new framework for developing Android applications I showed it to my friends. We together made some research to determine what would be needed to make an android application for Epoka Dormitory. The new framework name was FLUTTER and as I knew it a new, powerful and very useful tool for any kind of android application. Flutter seemed very easy and me and Kristjan suggested the idea of building an application for Epoka Dormitory.
 ***
