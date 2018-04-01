@@ -1,3 +1,7 @@
+### 01/04/2018
+
+In this week I continued watching some more Symphony tutorials on how it is building an application with this framework. Next since I had to write about non functional requirements , I took some time to read about the difference between functional requirements and non-functional requirements. There was a lot to read about, but in the end I decided which non functional requirements I should write about and finishing the document before Tuesday.
+
 ### 23/03/2018
 
 Our group decided that we are going to use Symphony framework for building our web application. So this week was all about setting up the workspace for using symphony and some other plugins. Since I am using Windows for this process, there were a lot of difficulties when installing symphony.
