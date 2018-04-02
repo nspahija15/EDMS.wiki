@@ -1,9 +1,16 @@
 Welcome to EDMS Wiki!!! :100: 
 
+> #### 02.04.2018
+Until this date:
+* Were done:
+1. Semih and Kristian - completed the _Functional_ _Requirements_
+2. Aldo and Klevis - completed the _Non-Functional_ and _Product_ _Services_ 
+3. Nail -
+
 > #### 25.03.2018
 Until this date:
-* Were decided:
- 1. Kristian P. & Klevis Xh. - to made a research and gather some information on the image processing, using opencv
+* Were done:
+ 1. Kristian P. & Klevis Xh. - made a research and gathered some information on the image processing, using opencv
  2. All the group members continued with some more advances concepts of the symfony framework
  3. Nail S. decided to deal with the schema of the database
 ***
