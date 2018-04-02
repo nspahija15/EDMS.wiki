@@ -26,6 +26,8 @@ Until this date:
  1.  Kristian Pashollari - School Management System
  2.  Kristian Pashollari - Epoka Dormitory Management System | **_Current_**
  3.  Klevis Xhyra - A website where we would collect all the famous shops in Albania
+ 4.  Nail Spahija - Found the symfony tutorials and supported the team with them
+
 * All the group members had started learning some basic symfony tutorials.
 * Kristia Pashollari -> Has had the duty to talk with the Director of Epoka Dormitory.
 
