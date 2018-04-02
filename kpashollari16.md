@@ -1,4 +1,15 @@
->### 26-March-2018
+>### 02-April-2018
+
+This week i was more focused on learning and improving Symfony. I finished tutorials about symfony fundamentals and Twig templating which is of course the best way to develop with symfony. 
+I also wrote some of functional requirements of the project. Me and Semih had the duty to finish that until today. We discussed a bit together and came to some results.
+This week i had a short conversation with Marsed (Director of dormitory) about the project. He gave me an idea of how we should develop the application part. For the moment we have only long term applications in the Dormitory for the students who want to live at least 1 semester there. But what about if a student want to stay 1 or 2 weeks? We decided not to put this option because Dormitory does not provided it. There will be only permissions from director for at most 2 days for a visitor.
+***
+
+
+
+
+
+>### 25-March-2018
 
 This week I dealt a bit with openCV. Me and Klevis had the duty to complete face recognition and we both decided that the best way (easiest and fastest in real time processing perspective) was openCV. I found some different codes about face recognition, face comparison and saving them to a database. I checked all of them one by one and made some editing. The last part i left to Klevis (merging the codes in one).
 During the time being I also followed symfony tutorials. 
@@ -19,7 +30,7 @@ As we decided as a group to firstly finish up the web application of the Epoka D
 
 
 
-> ### 13-March-2018
+> ### 11-March-2018
 Until this day I made some research on what would be needed to make an android application for Epoka Dormitory. I also passed by a new android framework called FLUTTER. As i searched a bit on that i came to the result that is a new, powerful and very useful tool for any kind of android application. I proposed the idea of building an application for Epoka Dormitory.
 ***
 
