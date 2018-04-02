@@ -5,7 +5,7 @@ Until this date:
 * Were done:
 1. Semih and Kristian - completed the _Functional_ _Requirements_
 2. Aldo and Klevis - completed the _Non-Functional_ and _Product_ _Services_ 
-3. Nail -
+3. Nail - completed the _Executive_ _Summary_ and the _Domain_ _Requirements_
 
 > #### 25.03.2018
 Until this date:
