@@ -1,3 +1,7 @@
+### **01/04/2018**
+In this week we discuss about database desing, everyone has idea about it and i draw my database schema to share with the others. And I reseached about functional requirements and non-functional requirements. What are these? , why we need? , what is the difference between? etc. As we divide 2 grups , Kristijan and i worked together and finished the table of functional requirements.
+
+*** 
 ### **25/03/2018**
 Until today i have watched a lot of Symfony tutorials Nail gave us. I learned what is symfony, for what is being used mostly and its logic. Firstly it came a bit hard and i got some help from Kristijan. After that it got pretty easy and cool. I passed to doctrine (its Database realational mapper) and had a look. I learned also composer tool.
 That was for this week in a few words.
