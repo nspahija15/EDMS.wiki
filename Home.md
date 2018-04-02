@@ -7,6 +7,10 @@ Until this date:
 2. Aldo and Klevis - completed the _Non-Functional_ and _Product_ _Services_ 
 3. Nail - completed the _Executive_ _Summary_ and the _Domain_ _Requirements_
 
+
+***
+
+
 > #### 25.03.2018
 Until this date:
 * Were done:
