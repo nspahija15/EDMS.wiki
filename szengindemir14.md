@@ -1,5 +1,5 @@
 ### **01/04/2018**
-In this week we discuss about database desing, everyone has idea about it and i designed my database schema to share with the others. And I reseached about functional requirements and non-functional requirements. What are these? , why we need? , what is the difference between? etc. As we divided two groups , Kristijan and i worked together and finished the table of functional requirements. Also i keep on watching symfony tutarials , next week i will be ready to coding for our project.
+During this week we discussed about database design. Everyone had some different idea about it and I designed my database schema to share with the others. I researched about functional requirements and non-functional requirements. What are these? , why we need? , what is the difference between? etc. As we divided two groups , Kristjan and I worked together and finished the table of functional requirements. Also I kept on watching symfony tutarials. Next week I will be ready to start coding our project.
 
 *** 
 ### **25/03/2018**
