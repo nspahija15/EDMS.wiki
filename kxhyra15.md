@@ -25,3 +25,12 @@ Also I have to mention that filling the Specification Requirements was a challen
 Also during the week I followed some tutorials on Symfony and I think i will finish them by tomorrow and we will be ready to start coding our project after discussing with other members.
 
 ***
+
+>### 9 April 2018
+
+02-April-2018
+This week I was focused in tutorials about Symfony and i finished them. 
+I'm ready now for the work we will take on Tuesday.  
+I also wrote some non-functional requirements of the project. 
+
+***
