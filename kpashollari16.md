@@ -1,6 +1,19 @@
+>### 10-April-2018
+
+This week I finished all Symfony tutorials including Doctrine and Twig templating. I believe that now I am ready to start developing our project.
+
+***
+
+
+
+
+
+
+
+
 >### 02-April-2018
 
-This week i was more focused on learning and improving Symfony. I finished tutorials about symfony fundamentals and Twig templating which is of course the best way to develop with symfony. 
+This week i was more focused on learning and improving Symfony. I finished half of tutorials about symfony. 
 I also wrote some of functional requirements of the project. Me and Semih had the duty to finish that until today. We discussed a bit together and came to some results.
 This week i had a short conversation with Marsed (Director of dormitory) about the project. He gave me an idea of how we should develop the application part. For the moment we have only long term applications in the Dormitory for the students who want to live at least 1 semester there. But what about if a student want to stay 1 or 2 weeks? We decided not to put this option because Dormitory does not provided it. There will be only permissions from director for at most 2 days for a visitor.
 ***
