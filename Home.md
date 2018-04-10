@@ -1,5 +1,12 @@
 Welcome to EDMS Wiki!!! :100: 
 
+> #### 09.04.2018
+Until this day, the group achieved:
+1. Kristian, Semih, Klevis, Aldo dealt and finished the symfony tutorials
+2. Nail finished the sketches for the project. Also he made a meeting with the director of the dormitory. 
+
+***
+
 > #### 02.04.2018
 Until this date:
 * Were done:
