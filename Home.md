@@ -2,8 +2,8 @@ Welcome to EDMS Wiki!!! :100:
 
 > #### 09.04.2018
 Until this day, the group achieved:
-1. Kristian, Semih, Klevis, Aldo dealt and finished the symfony tutorials
-2. Nail finished the sketches for the project. Also he made a meeting with the director of the dormitory. 
+1. Kristian, Semih, Klevis, Aldo dealt and finished all the symfony tutorials, and now they are ready to deal with the project.
+2. Nail finished the sketches for the project. Also he made a meeting with the director of the dormitory Mr. Marsed Leti. 
 
 ***
 
