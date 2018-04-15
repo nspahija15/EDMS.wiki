@@ -1,3 +1,11 @@
+### **16/04/2018**
+bu hafta herkese bi bolum verildi grafigin cizilmesi icin , bende finans kismini yaptim , ve functional functional requirements nail ile birlikte duzelttik, ekledik , cikardik ... 
+*** 
+
+### **10/04/2018**
+This week I finished more Symfony tutorials about Twig templating. And i practiced some symfony project.Now I am ready to start developing our project.
+*** 
+
 ### **01/04/2018**
 During this week we discussed about database design. Everyone had some different idea about it and I designed my database schema to share with the others. I researched about functional requirements and non-functional requirements. What are these? , why we need? , what is the difference between? etc. As we divided two groups , Kristjan and I worked together and finished the table of functional requirements. Also I kept on watching symfony tutarials. Next week I will be ready to start coding our project.
 
