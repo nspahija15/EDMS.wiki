@@ -1,3 +1,6 @@
+### 15/04/2018
+I reviewed and added some more information for Non-Functional requirements. Also this week I had to deal with Student User case and all possible User Scenarios for our system.
+
 ### 09/04/2018
 This week was about studying Doctrine. It is way easier than other applications similar to Doctrine. I learned how to set up the environment for it, got ready some data and how to use it with Symphony.
 
