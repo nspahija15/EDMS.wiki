@@ -1,5 +1,5 @@
 ### **16/04/2018**
-bu hafta herkese bi bolum verildi grafigin cizilmesi icin , bende finans kismini yaptim , ve functional functional requirements nail ile birlikte duzelttik, ekledik , cikardik ... 
+in this week everyone needed to draw graph, and i have done finance part.then i and nail edited functional functional requirements part in book.
 *** 
 
 ### **10/04/2018**
