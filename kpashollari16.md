@@ -1,3 +1,16 @@
+>### 17-April-2018
+
+This week i made some editings in the Document of Requirements. I added some functional requirements, erased most of the "Master" duties. As we thought that it would not be a good idea to deal with it.
+Besides i also made the use case diagram for the assistants perspective (Everyone had to deal with it own).
+
+***
+
+
+
+
+
+
+
 >### 10-April-2018
 
 This week I finished all Symfony tutorials including Doctrine and Twig templating. I believe that now I am ready to start developing our project.
