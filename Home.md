@@ -3,8 +3,11 @@ Welcome to EDMS Wiki!!! :100:
 
 > #### 16.04.2018
 Until this day, the group achieved:
-1. Kristian,Aldo,Klevis dealt with the requirements document by making their own use case diagrams.
-2. Nail dealt with the page settup , page review ,director use case diagrams
+1. Kristian dealt with assistant user case diagram , and master duties.
+2. Aldo dealt with the non-functional requirements, Student User Case diagram and User scenarios.
+3. Klevis dealt with the requirements document by making their own use case diagrams.
+4. Semih dealt with the finance user case diagram and with functional requirements.
+5. Nail dealt with the page setup , page review ,director use case diagrams, functional requirements,non-functional requirements, user case. Also he rechecked the User sceneries. 
 ***
 
 
