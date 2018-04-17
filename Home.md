@@ -1,5 +1,13 @@
 Welcome to EDMS Wiki!!! :100: 
 
+
+> #### 16.04.2018
+Until this day, the group achieved:
+1. Kristian,Aldo,Klevis dealt with the requirements document by making their own use case diagrams.
+2. Nail dealt with the page settup , page review ,director use case diagrams
+***
+
+
 > #### 09.04.2018
 Until this day, the group achieved:
 1. Kristian, Semih, Klevis, Aldo dealt and finished all the symfony tutorials, and now they are ready to deal with the project.
