@@ -28,9 +28,13 @@ Also during the week I followed some tutorials on Symfony and I think i will fin
 
 >### 9 April 2018
 
-02-April-2018
 This week I was focused in tutorials about Symfony and i finished them. 
 I'm ready now for the work we will take on Tuesday.  
 I also wrote some non-functional requirements of the project. 
+
+***
+>### 17 April 2018
+
+This week I was focused in tutorials about designing my dashboard that will be the page of the technical staff. As we have mentioned in meeting reports we have started coding the web-page according to the sketches. Also I dealt with the user-scenarios and diagram and use-cases as the work was divided for each of the member. I also have designed the web-page as i thought it would be more user friendly. Actually i have written some part of the code but i haven uploaded it yet.
 
 ***
