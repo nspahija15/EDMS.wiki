@@ -1,3 +1,13 @@
+>### 7-May-2018
+
+During the past weeks I have been dealing with symfony, learning it by doing the project. firstly i started cloning the project src from bitbucket which was created by Nail. I learned how to use Git Bash too.
+After creating the environment to work with i created the controlers needed and the pages to be render with twig. In the meanwhile i also created all the routes of the assistant role.
+After have all these thing completed i made some css editings. I created some cards to be used in the homepage of all users. besides i made some changes to the design of the default pages. These designs may change during the time being, but for now there are OK.
+
+***
+
+
+
 >### 17-April-2018
 
 This week i made some editings in the Document of Requirements. I added some functional requirements, erased most of the "Master" duties. As we thought that it would not be a good idea to deal with it.
