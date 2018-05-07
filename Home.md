@@ -1,6 +1,6 @@
 Welcome to EDMS Wiki!!! :100: 
 
-> #### 08.05.2018
+> #### 06.05.2018
 Until this day, the group achieved:
 1.
 2.
