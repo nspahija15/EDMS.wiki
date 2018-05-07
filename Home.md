@@ -1,5 +1,15 @@
 Welcome to EDMS Wiki!!! :100: 
 
+> #### 08.05.2018
+Until this day, the group achieved:
+1.
+2.
+3.
+4.
+5.
+***
+
+
 
 > #### 16.04.2018
 Until this day, the group achieved:
