@@ -38,3 +38,7 @@ I also wrote some non-functional requirements of the project.
 This week I was focused in tutorials about designing my dashboard that will be the page of the technical staff. As we have mentioned in meeting reports we have started coding the web-page according to the sketches. Also I dealt with the user-scenarios and diagram and use-cases as the work was divided for each of the member. I also have designed the web-page as i thought it would be more user friendly. Actually i have written some part of the code but i haven uploaded it yet.
 
 ***
+>### 17 April 2018
+This week after the midterms I started coding my page that is related with Technical Problems in Symfony. There are minor things to fix and some functionalities to add according to sketches and description.
+
+***
