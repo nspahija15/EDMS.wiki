@@ -2,11 +2,12 @@ Welcome to EDMS Wiki!!! :100:
 
 > #### 06.05.2018
 Until this day, the group achieved:
-1.
-2.
-3.
-4.
-5.
+1.Nail dealt with the login page , page security,director pages (only some of them) and designing them, also started building the components for the entrance security( face recognition and face comparison).
+2.Kristian started with the assistants page in symfony, by adding and designing the assistant pages.
+3.Aldo started with the student pages in symfony.
+4.Klevis started with the technical staff pages in symfony.
+5.Semih started with the finance page in symfony.
+
 ***
 
 
