@@ -1,3 +1,6 @@
+### 15/05/2018
+This week I had to deal with Activity Diagram, diagrams are saved in png and xml format so changes can be made anytime and continue coding the student page.
+
 ### 8/05/2018
 This week I started with student page using symphony. At first I used some ready sketches made by other group members and then decided on the design of the page. There may be other changes on the design during the build.
 
