@@ -1,3 +1,10 @@
+>### 7-May-2018
+
+Till now I was dealing with symfony to learn more for our project.Then i learned about gitbucket to clone code to my computer. Then I cloned the EDMS project from bitbucket that was created by Nail.
+After copied the project , i started to create controllers and twig pages for designing webpage. Then i created Router for finanse role. I did not work css part alot because Kristjan and Nail has done the template of webpage for all of roles.I created some view for finanse values.i will add more thing during the project but it seems OK till now.
+
+***
+
 ### **16/04/2018**
 in this week everyone needed to draw graph, and i have done finance part.then i and nail edited functional functional requirements part in book.
 *** 
