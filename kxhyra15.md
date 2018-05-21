@@ -42,3 +42,12 @@ This week I was focused in tutorials about designing my dashboard that will be t
 This week after the midterms I dealt with Symfony and started coding my page that is related with Technical Problems in Symfony. With the help of Nail and Kristjan i have started fixing my own part of the project. Wiht Kristjan assistance I cloned the EDMS project form Bitbucket. During this process i learned some of the Git commands and together with Kristjan we fixed some issues in my laptop related with Git. There are minor things to fix and some functionalities to add according to sketches and description.
 
 ***
+
+>### 14 May 2018
+I dealt with Symfony and continued coding my page that is related with Technical Problems in Symfony. I also dealt with Diagrams and helped other members of the group.
+
+***
+
+>### 21 May 2018
+I did some changes to the web-page modifying some of Tech Problem interfaces. I have faced some problems during the implementation but hopefully i fixed them. There is a little work to do and we are optimistic that we will finish it by the end of semester
+***
