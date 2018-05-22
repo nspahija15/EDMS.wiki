@@ -1,10 +1,10 @@
 ### **21/05/2018**
-symfony
+in this week i dealt with symfony project . I edited Twig part and designed with css and bootsrap.
 
 ***
 
 ### **14/05/2018**
-I dealt with Symfony and continued coding my page. I founded the solutions for Finans problems and also related with graphs.
+In this week I was dealing with Symfony and continued coding my page. i created controller and routers for finance part of project and also related with collabration diagram.
 ***
 
 ### **07/05/2018**
