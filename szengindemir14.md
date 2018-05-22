@@ -4,8 +4,7 @@ symfony
 ***
 
 ### **14/05/2018**
-diagrams and symfony
-
+I dealt with Symfony and continued coding my page. I founded the solutions for Finans problems and also related with graphs.
 ***
 
 ### **07/05/2018**
