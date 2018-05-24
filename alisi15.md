@@ -1,3 +1,6 @@
+### 24/05/2018
+I am still working with the student page , currently some forms need to be completed and bug fixes.
+
 ### 15/05/2018
 This week I had to deal with Activity Diagram, diagrams are saved in png and xml format so changes can be made anytime and continue coding the student page.
 
