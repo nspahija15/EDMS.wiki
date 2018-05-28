@@ -1,3 +1,23 @@
+>### 28-May-2018
+
+This week i made from the beginning to the end all state diagrams due to some problems specified by Prof. Igli.
+Besides i studied some kinds of diagrams left to be finished in order to complete the whole project. 
+***
+
+
+
+
+>### 21-May-2018
+
+During the past week i have done some slight editing to the code. Lastly i have finished state diagrams in each users perspective. We checked them with the group and everything seemed to be OK.
+***
+
+
+
+
+
+
+
 >### 7-May-2018
 
 During the past weeks I have been dealing with symfony, learning it by doing the project. firstly i started cloning the project src from bitbucket which was created by Nail. I learned how to use Git Bash too.
