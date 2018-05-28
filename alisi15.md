@@ -1,3 +1,6 @@
+###29/05/2018
+I made some fixes on the activity diagrams and needed to make some changes on the payment class for the student home page.
+
 ### 24/05/2018
 I am still working with the student page , currently some forms need to be completed and bug fixes.
 
