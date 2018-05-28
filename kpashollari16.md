@@ -2,6 +2,8 @@
 
 This week i made from the beginning to the end all state diagrams due to some problems specified by Prof. Igli.
 Besides i studied some kinds of diagrams left to be finished in order to complete the whole project. 
+We had a meeting as a group and decided then who will take what is left to be done.
+the document is kept by Klevis.
 ***
 
 
