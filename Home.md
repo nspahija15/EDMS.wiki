@@ -1,6 +1,17 @@
 Welcome to EDMS Wiki!!! :100: 
 
 
+> #### 28.05.2018
+Until this day, the group achieved:
+1. Nail dealt with the camera security, and socket comunication btw the servers. Director page updates related to camera management. Updating database schema and Sequence Diagram upates from of the previous week.
+2. Kristian dealt with the State Diagram.
+3. Aldo dealt with the Activity Diagram, and also continued with coding for the student page.
+4. Klev dealt with the Swimlanes Diagram updates.
+5. Semih dealt with the Collaboration Diagram updates.
+
+***
+
+
 > #### 13.05.2018
 Until this day, the group achieved:
 1. Nail dealt with the face detection part of our project, Implementation of the database schema and Sequence Diagram.
