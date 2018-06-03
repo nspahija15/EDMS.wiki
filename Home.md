@@ -92,7 +92,7 @@ Until this date:
  4.  Nail Spahija - Found the symfony tutorials and supported the team with them
 
 * All the group members had started learning some basic symfony tutorials.
-* Kristia Pashollari -> Has had the duty to talk with the Director of Epoka Dormitory.
+* Kristian Pashollari -> Has had the duty to talk with the Director of Epoka Dormitory.
 
 
 ***
