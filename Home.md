@@ -1,6 +1,16 @@
 Welcome to EDMS Wiki!!! :100: 
 
 
+> #### 03.06.2018
+Until this day, the group achieved:
+1. Nail dealt with the message encryption and decryption between the servers, Director page updates related to the camera student registration and removing members. He finished the homepage and registration page of the project. Added some features which make possible for checking if the members are uploading an image with their face or not. Finished the Database schema and ERD. Also updated and fixed some schema problems of the class diagrams.
+2. Kristian dealt with the Component Diagram, and made function some part of the Assistants page, such as form management, student reports.
+3. Aldo dealt with the DFD, Added form and made functional some parts of the project.
+4. Klevis dealt with the Deployment Diagram, and made functional all of the technical staff page requirements.
+5. Semih dealt with the Class Diagram , Object Diagram and some features of the finance parts.
+
+***
+
 > #### 28.05.2018
 Until this day, the group achieved:
 1. Nail dealt with the camera security, and socket comunication btw the servers. Director page updates related to camera management. Updating database schema and Sequence Diagram upates from of the previous week.
