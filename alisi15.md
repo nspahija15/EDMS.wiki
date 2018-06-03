@@ -1,3 +1,6 @@
+### 03/06/2018
+I finished the DFD diagrams and continued coding with forms, and added some functions to it.
+
 ### 29/05/2018
 I made some fixes on the activity diagrams and needed to make some changes on the payment class for the student home page.
 
