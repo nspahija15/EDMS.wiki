@@ -55,3 +55,8 @@ I did some changes to the web-page modifying some of Tech Problem interfaces. I 
 >### 31 May 2018
 During these days i modified the code and also dealt with the last diagrams we have to deliver. I also modified some things in the final documents. Also We had a meeting report on 23 May where we divided the work for this final week. 
 ***
+
+>### 04 June 2018
+Adding the final touches to the most spectacular project ever . Also preparing the final document organizing and reviewing it.  
+***
+
